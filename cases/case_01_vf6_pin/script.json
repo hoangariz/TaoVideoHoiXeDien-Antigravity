@@ -1,0 +1,141 @@
+{
+  "title": "VF6 Eco mới chạy 2.700 km tụt km pin - Có phải chai pin?",
+  "fps": 30,
+  "hasVoice": true,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "type": "hook",
+      "durationSec": 3.46,
+      "accent": "#ef4444",
+      "tag": "HỎI ĐÁP CHỦ XE VF6 ECO",
+      "headline": "Mới đi 2.700 km đã tụt pin? Khoan vội lo!",
+      "voiceover": "Mới chạy hai nghìn bảy trăm cây mà tụt pin? Khoan vội kết luận chai pin!",
+      "subtitle": "Mới chạy 2.700 km mà tụt pin? Khoan vội kết luận chai pin!",
+      "highlight": "Khoan vội kết luận",
+      "gaugeStart": 485,
+      "gaugeEnd": 452,
+      "gaugeLabel": "BÁO 100% PIN",
+      "audioFile": "audio/scene_01.wav"
+    },
+    {
+      "id": "scene_02",
+      "type": "specs",
+      "durationSec": 6.89,
+      "accent": "#38bdf8",
+      "tag": "THÔNG SỐ CHÍNH HÃNG VF6 ECO",
+      "headline": "Pin LFP siêu bền",
+      "mythText": "❌ PIN CHAI SỚM?",
+      "voiceover": "Khoan đã! VF6 Eco dùng pin LFP năm mươi chín phẩy sáu ki lô oát giờ cực bền, chuẩn hãng bốn trăm tám mươi lăm cây số.",
+      "subtitle": "Khoan đã! VF6 Eco dùng pin LFP 59,6 kWh cực bền, chuẩn hãng 485 km NEDC.",
+      "highlight": "pin LFP 59,6 kWh",
+      "specLines": [
+        {
+          "text": "🔋 Pin LFP 59,6 kWh — siêu bền, ít chai",
+          "color": "#38bdf8"
+        },
+        {
+          "text": "🛣️ Chuẩn NEDC: 485 km (WLTP ~400 km)",
+          "color": "#4ade80"
+        }
+      ],
+      "audioFile": "audio/scene_02.wav"
+    },
+    {
+      "id": "scene_03",
+      "type": "chart",
+      "durationSec": 4.76,
+      "accent": "#4ade80",
+      "tag": "ĐỐI CHỨNG THỰC TẾ CỘNG ĐỒNG",
+      "headline": "Chạy 8 vạn mới mất ~8%!",
+      "voiceover": "Thực tế nhiều anh em chạy tới tám vạn cây số mà đồng hồ vẫn báo còn bốn trăm bốn mươi bốn cây.",
+      "subtitle": "Thực tế anh em chạy tới 8 vạn km mà đồng hồ vẫn báo còn 444 cây số.",
+      "highlight": "444 cây số",
+      "bars": [
+        {
+          "label": "Mới xuất xưởng",
+          "value": 485,
+          "unit": "km",
+          "color": "#38bdf8"
+        },
+        {
+          "label": "Chạy 1,6 vạn km",
+          "value": 475,
+          "unit": "km",
+          "color": "#4ade80"
+        },
+        {
+          "label": "Chạy 3,5 vạn km",
+          "value": 456,
+          "unit": "km",
+          "color": "#a3e635"
+        },
+        {
+          "label": "Chạy 8,0 vạn km",
+          "value": 444,
+          "unit": "km",
+          "color": "#facc15"
+        }
+      ],
+      "footerNote": "Vậy tại sao đi ít lại tụt km? 👉",
+      "audioFile": "audio/scene_03.wav"
+    },
+    {
+      "id": "scene_04",
+      "type": "lfp_science",
+      "durationSec": 7.35,
+      "accent": "#fbbf24",
+      "tag": "ĐẶC TÍNH KỸ THUẬT PIN LFP",
+      "headline": "Điện áp “phẳng” ở 20–90% → BMS dễ đọc lệch!",
+      "voiceover": "Pin LFP có điện áp phẳng ở dải hai mươi đến chín mươi phần trăm, nên khi đi ít, mạch BMS chưa cân bằng cell và báo tụt ảo.",
+      "subtitle": "Pin LFP có điện áp phẳng ở dải 20–90%, đi ít khiến BMS chưa cân bằng cell.",
+      "highlight": "điện áp phẳng",
+      "curveLabel": "Dải 20%–90% phẳng lì → BMS khó đo chuẩn!",
+      "batteryMode": "unbalanced",
+      "audioFile": "audio/scene_04.wav"
+    },
+    {
+      "id": "scene_05",
+      "type": "checklist",
+      "durationSec": 6.12,
+      "accent": "#4ade80",
+      "tag": "KHUYẾN CÁO HÃNG & KINH NGHIỆM THỢ",
+      "headline": "3 việc làm ngay để pin chuẩn:",
+      "voiceover": "Bạn chỉ cần sạc đầy một trăm phần trăm mỗi tháng một lần để cân bằng cell, đặt lại hành trình về không và chạy xe đều hơn.",
+      "subtitle": "Hãy sạc đầy 100% mỗi tháng một lần để BMS cân bằng cell và reset ODO.",
+      "highlight": "100% mỗi tháng",
+      "items": [
+        {
+          "title": "Sạc đầy 100% (1 lần/tháng) để BMS cân Cell",
+          "desc": "",
+          "color": "#4ade80"
+        },
+        {
+          "title": "Nhấn giữ ODO, Reset hành trình A/B về 0",
+          "desc": "",
+          "color": "#38bdf8"
+        },
+        {
+          "title": "Chạy đều hơn — số km ước lượng sẽ tăng lại",
+          "desc": "",
+          "color": "#fbbf24"
+        }
+      ],
+      "audioFile": "audio/scene_05.wav"
+    },
+    {
+      "id": "scene_06",
+      "type": "cta",
+      "durationSec": 4.0,
+      "accent": "#4ade80",
+      "tag": "CỘNG ĐỒNG XE ĐIỆN",
+      "headline": "XE BẠN 100% PIN BÁO BAO NHIÊU KM?",
+      "voiceover": "Xe bạn sạc đầy đang báo bao nhiêu cây số? Bình luận chia sẻ bên dưới nhé!",
+      "subtitle": "Xe bạn sạc đầy đang báo bao nhiêu km? Bình luận chia sẻ bên dưới nhé!",
+      "highlight": "bao nhiêu km",
+      "cta": "COMMENT KHOE BÊN DƯỚI NHÉ! 👇",
+      "audioFile": "audio/scene_06.wav"
+    }
+  ],
+  "voiceFile": "voice.wav"
+}
